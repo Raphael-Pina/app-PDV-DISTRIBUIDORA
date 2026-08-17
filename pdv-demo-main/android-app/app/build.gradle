@@ -1,0 +1,14 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "br.com.distribuidorapdv.gestao"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "br.com.distribuidorapdv.gestao"
+        minSdk 24
+        targetSdk 35
+        versionCode 8
+        versionName "1.3.0"
+    }
+}
