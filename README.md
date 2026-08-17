@@ -98,7 +98,7 @@ Esse comportamento fica completamente inativo sem a variável — é assim que o
 
 ### 👤 Autor
 
-**Felipe Brisola** — [LinkedIn](https://linkedin.com/in/felipebrisola/) · [GitHub](https://github.com/Brisolaa) · brisola.dev@gmail.com
+**Raphael-Pina-&-Rafael-Crepaldi**
 
 ---
 ---
@@ -162,4 +162,4 @@ The environment at [pdv-demo.onrender.com](https://pdv-demo.onrender.com) runs w
 
 ### 👤 Author
 
-**Felipe Brisola** — [LinkedIn](https://linkedin.com/in/felipebrisola/) · [GitHub](https://github.com/Brisolaa) · brisola.dev@gmail.com
+**Raphael-Pina-&-Rafael-Crepaldi**
